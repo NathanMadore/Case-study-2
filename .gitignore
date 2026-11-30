@@ -1,0 +1,26 @@
+# Course material (not ours to redistribute)
+docs/*.pdf
+
+# Report exports (the PDF is submitted on ZoneCours)
+report/*.pdf
+
+# Word / Office lock and temp files
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
