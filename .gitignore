@@ -1,8 +1,5 @@
-# Course material (not ours to redistribute)
-docs/*.pdf
-
-# Report exports (the PDF is submitted on ZoneCours)
-report/*.pdf
+# Personal notes and course material (kept locally, not shared)
+notes/
 
 # Word / Office lock and temp files
 ~$*
